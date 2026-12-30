@@ -83,17 +83,18 @@
             android:layout_height="wrap_content"
             android:text="כניסה"
             android:textColor="@color/darkGreen"
-            android:textSize="16sp"
+            android:textSize="23sp"
             android:textStyle="bold"
             android:clickable="true"
-            android:focusable="true" />
+            android:focusable="true"
+            />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="כבר יש לך חשבון? "
             android:textColor="@color/green"
-            android:textSize="18sp" />
+            android:textSize="20sp" />
     </LinearLayout>
 
     <TextView
@@ -101,7 +102,7 @@
         android:layout_height="wrap_content"
         android:text="בלי לחץ. על צעד קטן נחשב."
         android:textColor="@color/green"
-        android:textSize="13sp"
+        android:textSize="16sp"
         android:layout_alignParentBottom="true"
         android:layout_centerHorizontal="true"
         android:layout_marginBottom="60dp" />
